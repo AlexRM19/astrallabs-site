@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kiun — Delete your account</title>
-<meta name="description" content="How to delete your Kiun account and data: what is erased, what is kept and for how long, and how to ask.">
+<meta name="description" content="How to delete your Kiun account and data: what is erased, what remains and for how long, and how to ask without the app.">
 <meta name="theme-color" content="#0A1020">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,43 +28,63 @@
   </header>
 
   <section class="page-hero doc-hero">
-    <p class="meta">Last updated: 18 October 2026</p>
+    <p class="meta">Last updated: 1 January 2027</p>
     <h1>Delete your account — Kiun</h1>
-    <p class="intro" style="font-size:17px;line-height:1.7;color:#C3CBD9;max-width:66ch">This page explains how to delete your Kiun account and everything attached to it, what we are required to keep, and how to ask if you no longer have the app.</p>
+    <p class="intro" style="font-size:17px;line-height:1.7;color:#C3CBD9;max-width:66ch">This page explains how to delete your Kiun account and the data attached to it, what remains afterwards, and how to ask if you no longer have the app.</p>
     <div class="callout">
-      <strong>The fastest way:</strong> in the app, open Settings → Delete account and confirm. The account and its data are erased on our servers straight away.
+      <strong>The fastest way:</strong> in the app, open Profile → Delete account and confirm. This cannot be undone. A Google Play subscription is not cancelled automatically: cancel it in Google Play.
     </div>
   </section>
 
   <article class="doc tight">
-    <h2 class="label">How to request deletion</h2>
+    <h2 class="label">How to delete your account</h2>
     <div class="stack">
       <ul class="principles dense plain">
-        <li><strong>In the app</strong> — Settings → Delete account → confirm. This works for every account type, including anonymous ones.</li>
-        <li><strong>By email</strong> — write to <a href="mailto:contact@astrallabs.eu">contact@astrallabs.eu</a> from the address you registered with and ask us to delete the account. We erase it after confirming the request comes from that address.</li>
-        <li><strong>Anonymous accounts</strong> have no email address, so we cannot verify a request sent by email. Delete an anonymous account in the app.</li>
+        <li><strong>In the app</strong> — Profile → Delete account → confirm. This also works if you use the app without signing in.</li>
+        <li><strong>By email</strong> — write to <a href="mailto:contact@astrallabs.eu">contact@astrallabs.eu</a> from the address you signed up with and ask us to delete the account. We delete it after confirming that the request comes from that address.</li>
+        <li><strong>If you use the app without signing in</strong>, we have no address to check an emailed request against, so delete the data in the app.</li>
       </ul>
     </div>
 
     <h2 class="label">What is deleted</h2>
     <div class="stack">
+      <p>The following is deleted from our working database at once:</p>
       <ul class="principles dense plain">
-        <li>Your account and sign-in details (email address or Google identifier).</li>
-        <li>All saved charts, including charts you entered for other people, with the birth details and names you gave them.</li>
-        <li>All conversations and the interpretations produced in them.</li>
-        <li>Your credit balance, subscription tier and credit movement log. Unused credits are lost and are not refunded by deletion.</li>
-        <li>Any reports you filed about AI answers, which contain the text of the reported answer.</li>
+        <li>your account and sign-in details: email address, Google account number, active sessions;</li>
+        <li>all saved charts, including those you entered for other people, with their birth details and names;</li>
+        <li>all conversations with the Oracle;</li>
+        <li>all documents, including paid ones. Save what you want to keep before you delete the account;</li>
+        <li>the reports you sent about AI answers;</li>
+        <li>our record of your subscription.</li>
       </ul>
+      <p>If you have signed in both with Google and with an email code, these may be two separate accounts. Delete each of them.</p>
     </div>
 
-    <h2 class="label">What is kept, and for how long</h2>
-    <div class="stack">
-      <p>Polish tax and accounting law requires us to keep records of paid transactions. Before your account is erased, each purchase is copied into an anonymised purchase journal that holds only the store transaction identifier, the product identifier (SKU), the number of crystals, and the date. The journal has no link to you: no account identifier, no email, no name.</p>
-      <p>We keep that journal for as long as the law requires. Purchases themselves are also recorded by Google Play, which keeps its own records under its own policies.</p>
+    <h2 class="label" id="kept">What remains, and for how long</h2>
+    <div class="stack" style="gap:24px">
+      <table>
+        <thead>
+          <tr><th>Data</th><th>How long and why</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="key half">Purchase records: store, transaction number, product, dates, refund. No account identifier, email or name</td><td>Without a time limit, so that one purchase cannot be used twice</td></tr>
+          <tr><td class="key half">If you signed in with Google: a one-way hash of your Google account number and the number of free questions used</td><td>Without a time limit, so that free questions do not start over when you sign in again</td></tr>
+          <tr><td class="key half">Usage events, without your account identifier</td><td>Up to 12 months from the event, for statistics</td></tr>
+          <tr><td class="key half">Kiun+ limits already used, under a one-way hash</td><td>Until the end of the day or, at the latest, of the month, so that limits do not start over</td></tr>
+          <tr><td class="key half">Copies of recent Oracle answers, not linked to your account</td><td>Up to 3 days; answers about a couple, up to 30 days</td></tr>
+          <tr><td class="key half">Server log: IP address, time, the address requested</td><td>14 days, for security</td></tr>
+          <tr><td class="key half">Backup copies of the database</td><td>Up to 30 days, then they are deleted</td></tr>
+          <tr><td class="key half">The random identifier of the deleted account</td><td>35 days, so that we can delete the account again if we have to restore a backup</td></tr>
+        </tbody>
+      </table>
+      <p>RevenueCat, which confirms purchases for us, keeps the purchase history under the random identifier of the deleted account. To have it deleted there as well, write to <a href="mailto:contact@astrallabs.eu">contact@astrallabs.eu</a> before you delete the account. Google Play keeps its own records of your purchases under its own policies.</p>
     </div>
+
+    <h2 class="label">Data on your phone</h2>
+    <p>When you delete the account in the app, your birth details, the people you added and the copies of your charts are removed from that phone too. Only settings such as the language stay. If we delete the account at your request by email, or you have used the app on another phone, uninstall the app there or clear its storage in the Android settings. If backup is turned on in your Android settings, a copy may also be in your Google account, where you can delete it.</p>
 
     <h2 class="label">Subscriptions</h2>
-    <p>Deleting your account does not cancel a subscription bought through Google Play. Cancel it in Google Play under Payments &amp; subscriptions, otherwise the store may keep charging you.</p>
+    <p>Deleting your account does not cancel a subscription bought through Google Play. Cancel it in Google Play under Payments &amp; subscriptions, otherwise the store will keep charging you.</p>
 
     <h2 class="label">More</h2>
     <p>What else we store and who receives it is described in the <a href="/bazi/privacy/">privacy policy</a>; the rules of the service are in the <a href="/bazi/terms/">terms of use</a>. Questions: <a href="mailto:contact@astrallabs.eu">contact@astrallabs.eu</a>.</p>

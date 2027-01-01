@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kiun — Privacy Policy</title>
-<meta name="description" content="Privacy policy for the Kiun Android app: accounts, what is stored, Gemini, OpenAI, RevenueCat, AdMob, Supabase, and how to delete your data.">
+<meta name="description" content="Privacy policy for the Kiun Android app: what is stored, what is sent to the AI model, who processes it, how long it is kept, and how to delete it.">
 <meta name="theme-color" content="#0A1020">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,106 +28,137 @@
   </header>
 
   <section class="page-hero doc-hero">
-    <p class="meta">Last updated: 24 October 2026</p>
+    <p class="meta">Last updated: 1 January 2027</p>
     <h1>Privacy Policy — Kiun</h1>
-    <p class="intro" style="font-size:17px;line-height:1.7;color:#C3CBD9;max-width:66ch">This policy explains what the Kiun Android app collects, why, and who else sees it. It covers Kiun only; the Lexio app has <a href="/lexio/privacy/">a separate policy</a>.</p>
+    <p class="intro" style="font-size:17px;line-height:1.7;color:#C3CBD9;max-width:66ch">This policy explains what the Kiun Android app collects, why, who else receives it and how long it is kept. It covers the app only: the Kiun website has <a href="https://kiun.astrallabs.eu/en/privacy">its own policy</a>, and so does <a href="/lexio/privacy/">the Lexio app</a>.</p>
     <div class="callout">
-      <strong>Read this part if you read nothing else.</strong> To produce a reading, the birth details you enter and the questions you ask are sent to Google's Gemini model through our server. Your birth date, time and place are personal data, and chart questions are often private. Everything below describes how that is handled and how to erase it.
+      <strong>Read this part if you read nothing else.</strong> The app calculates your chart on your phone. When you ask the Oracle a question or order a document, our server sends the calculated chart and your question to an AI model, without your name, email address or account identifier. The app has no ads and no third-party analytics. You can delete your account in the app at any time.
     </div>
   </section>
 
   <article class="doc tight">
     <h2 class="label">Your account</h2>
     <div class="stack">
-      <p>The app supports three ways in, and they differ in what we learn about you:</p>
+      <p>There are three ways to use the app, and they differ in what we learn about you:</p>
       <ul class="principles dense plain">
-        <li><strong>Anonymous</strong> — no email, no name. A random identifier ties your charts and credits to the device. If you lose the device or reinstall, that account cannot be recovered.</li>
-        <li><strong>Email and password</strong> — we store your email address so you can sign in again and recover access.</li>
-        <li><strong>Sign in with Google</strong> — Google tells us your email address and account identifier. We do not receive your Google password, nor access to anything else in your Google account.</li>
+        <li><strong>Without an account</strong> — no email, no name. The app gets a random identifier that ties your data to this phone. If you lose the phone or reinstall the app, we cannot restore that data. If nothing is saved under the identifier, we delete it after 30 days.</li>
+        <li><strong>Email code</strong> — you enter your email address and we send you a one-time code. We store the address so that you can sign in again. There is no password.</li>
+        <li><strong>Google</strong> — Google tells us your email address and the number of your Google account. We do not receive your Google password or access to anything else in your Google account.</li>
       </ul>
     </div>
 
-    <h2 class="label">What we store on our servers</h2>
+    <h2 class="label">What we store on our server</h2>
     <div class="stack" style="gap:24px">
       <table>
         <thead>
           <tr><th>Data</th><th>Why</th></tr>
         </thead>
         <tbody>
-          <tr><td class="key half">Birth date, time and place you enter for a chart, plus any name you give it</td><td>To calculate the chart and to let you open a saved chart again later</td></tr>
-          <tr><td class="key half">The calculated chart itself</td><td>Cached so it need not be recomputed</td></tr>
-          <tr><td class="key half">Your questions and the interpretations produced in reply</td><td>So a conversation has history and you can reread past readings</td></tr>
-          <tr><td class="key half">Credit balance, subscription tier, and a log of credit movements</td><td>To run the paid features and to resolve billing disputes</td></tr>
-          <tr><td class="key half">How many rewarded ads you watched today</td><td>To enforce the daily limit and prevent abuse</td></tr>
-          <tr><td class="key half">Your interface language</td><td>To generate readings in the right language</td></tr>
+          <tr><td class="key half">Birth date, time and place, sex, and the name you give a chart</td><td>To open a saved chart again, on this phone or another one</td></tr>
+          <tr><td class="key half">Your questions to the Oracle and its answers</td><td>To keep the conversation and let you reread it</td></tr>
+          <tr><td class="key half">Documents you ordered, such as a full reading or a couple report</td><td>To write them and let you open them again</td></tr>
+          <tr><td class="key half">Purchases: product, store transaction number, dates, refunds, the state of your subscription</td><td>To give you what you paid for and to handle refunds</td></tr>
+          <tr><td class="key half">How many questions and documents you have used</td><td>To apply the limits of the free version and of Kiun+</td></tr>
+          <tr><td class="key half">AI answers you reported</td><td>To review them, see <a href="#reports">below</a></td></tr>
+          <tr><td class="key half">Events showing which features are used</td><td>To improve the app, see <a href="#analytics">below</a></td></tr>
         </tbody>
       </table>
-      <p>Charts you enter for other people — a partner, a child, a friend — are stored the same way. Please only enter someone else's birth details if they have agreed to it.</p>
-      <p>Our database is hosted on Supabase infrastructure. Access is restricted per user at the database level, so one account cannot read another's charts or conversations.</p>
+      <p>You choose the birth place from a list of cities. The app does not ask for your location.</p>
+      <p>Charts you enter for other people — a partner, a child, a friend — are stored the same way. Please enter someone else's birth details only if they have agreed to it.</p>
     </div>
 
-    <h2 class="label">What is stored on your device</h2>
-    <p>The app keeps a local cache of your charts and settings so it opens quickly and works while briefly offline. Uninstalling the app clears that cache, but does <em>not</em> delete your account or the data on our servers — see <a href="#deletion">deleting your data</a> below.</p>
+    <h2 class="label">What is stored on your phone</h2>
+    <div class="stack">
+      <p>The app keeps your birth details, the people you added, copies of saved charts and your settings on the phone, so that it opens quickly and works offline. Reminders are also scheduled on the phone: we have no notification server. If backup is turned on in your Android settings, a copy of this data may also be saved to your Google account.</p>
+      <p>To remove this data, uninstall the app or clear its storage in the Android settings. That does <em>not</em> delete your account or the data on our server: see <a href="#deletion">deleting your data</a>. Deleting your account in the app also removes the birth details, people and charts from that phone; only settings such as the language stay.</p>
+    </div>
+
+    <h2 class="label" id="ai">What is sent to the AI model</h2>
+    <div class="stack">
+      <p>The Oracle's answers and the documents are written by an AI model. Our server sends it:</p>
+      <ul class="principles dense plain">
+        <li>the calculated chart: the pillars, the balance of elements, the luck pillars with their years and ages, and your sex. For a couple, both charts;</li>
+        <li>for the Oracle, also your question, the recent messages of the same conversation, today's date and your time zone.</li>
+      </ul>
+      <p>We do not send your name, email address, account identifier, birth place, or birth date and time as you entered them. The chart is still personal data: the date of birth and the approximate time can be worked out from it. The model also sees whatever you write in a question, so leave out anything you would not want to share.</p>
+      <p>A finished Oracle answer is also kept in a separate store for up to 3 days, and an answer about a couple for up to 30 days, so that the same request need not be sent to the model twice. That copy is not linked to your account.</p>
+      <p>The forecast in Today and the answers in Ask are calculated by the app itself and do not use an AI model.</p>
+    </div>
 
     <h2 class="label">Who else receives your data</h2>
-    <div class="stack wide">
-      <div class="sub">
-        <h3>Google (Gemini) — AI interpretations</h3>
-        <p>When you request an interpretation, our server sends the relevant chart data and your question to Google's Gemini model and returns the answer to the app. The request goes from our server, never directly from your phone, and it does not carry your email address or account identifier. Google processes it as our service provider under their terms for API customers.</p>
-      </div>
-      <div class="sub">
-        <h3>OpenAI — fallback AI provider</h3>
-        <p>If Google's Gemini model is overloaded or unavailable, our server sends the same request to an OpenAI model instead, so that you still get your answer. As with Gemini, the request goes from our server only and does not carry your email address or account identifier. OpenAI acts as our service provider.</p>
-      </div>
-      <div class="sub">
-        <h3>RevenueCat — purchases</h3>
-        <p>If you buy credits or a subscription, purchase validation is handled by RevenueCat together with Google Play. They receive the purchase details and an identifier for your account. We never see your card number: payment is handled entirely by Google Play.</p>
-      </div>
-      <div class="sub">
-        <h3>Google AdMob — optional rewarded ads</h3>
-        <p>Watching an ad to earn credits is always optional; nothing in the app requires it. When you choose to watch one, Google AdMob serves it and may use your device's advertising identifier to select and measure it, as described in Google's own privacy policy. You can reset or delete that identifier in your Android settings. We also verify completed ad views server-side, which tells us that a view happened — not what was advertised to you.</p>
-      </div>
-      <div class="sub">
-        <h3>Supabase — hosting</h3>
-        <p>Supabase hosts the database, authentication and server functions on our behalf, and processes data only on our instructions.</p>
-      </div>
-      <p>We do not sell your data, and we do not share it with anyone beyond the providers listed above.</p>
+    <div class="stack">
+      <ul class="principles dense plain">
+        <li><strong>OVH</strong> — hosts our server, in Warsaw, Poland.</li>
+        <li><strong>Cloudflare</strong> — protects the server from attacks. All traffic between the app and the server passes through it.</li>
+        <li><strong>Google (Gemini)</strong> — the AI model. It receives what is listed in the section above.</li>
+        <li><strong>OpenAI</strong> — the backup AI model. It receives the same data, only when Gemini does not respond.</li>
+        <li><strong>Google Play</strong> — takes the payment under its own privacy policy. We never see your card number.</li>
+        <li><strong>RevenueCat</strong> — confirms purchases. It receives the purchase details and your account identifier.</li>
+        <li><strong>Brevo</strong> — sends the email with the sign-in code. It receives your email address and the code.</li>
+        <li><strong>Backblaze</strong> — stores backup copies of our database in the European Union. The copies are encrypted before they leave our server, and Backblaze does not have the key.</li>
+        <li><strong>Porkbun</strong> — forwards email sent to our support address.</li>
+        <li>Our accountant and public authorities, as far as the law requires.</li>
+      </ul>
+      <p>We do not sell your data, and we do not share it with anyone beyond those listed here.</p>
     </div>
 
     <h2 class="label" id="transfers">Transfers outside the EEA</h2>
     <div class="stack">
       <div class="callout"><strong>Draft for legal review (черновик для юриста).</strong> This paragraph has not yet been checked by a lawyer.</div>
-      <p>Some of the providers above — Google (Gemini), OpenAI, Supabase and RevenueCat — may process data on servers outside the European Economic Area, including in the United States. Where that happens we rely on the safeguards the GDPR provides for such transfers, such as the European Commission's standard contractual clauses or an adequacy decision, as offered by each provider in its terms for business customers.</p>
+      <p>Cloudflare, Google, OpenAI and RevenueCat may process data outside the European Economic Area, including in the United States. Such transfers rely on the European Commission's adequacy decision (the EU-U.S. Data Privacy Framework) where the provider is certified under it, or on the standard contractual clauses approved by the Commission. You can ask us for a copy of these safeguards.</p>
     </div>
 
-    <h2 class="label">Reports about AI answers</h2>
-    <div class="stack">
-      <p>Each AI answer in the app has a Report action. When you use it, we store the text of the reported answer, the reason you chose, your interface language, and the date. The report is linked to your account so that the same answer is not reported twice. Only we can read reports, and we use them to review and improve the service. A report is deleted together with your account.</p>
-    </div>
+    <h2 class="label" id="reports">Reports about AI answers</h2>
+    <p>Each Oracle answer has a Report action. When you use it, we store the text of the answer, the reason you chose, the app language and the date, linked to your account. We read reports ourselves and use them to improve the service. A report is deleted after 6 months, or earlier together with your account.</p>
 
     <h2 class="label" id="analytics">Usage analytics</h2>
     <div class="stack">
-      <p>To understand which features are used, we record a few events in our own database: whether you opened the compatibility screen (from your chart or from the chat), reached the score for a pair, and tapped "buy" or "share" in a pair report. Each record contains only your account identifier, the name of the event and the time. Names, birth dates, and the text of questions and answers are never part of it. Events are not shared with third parties and are not used for advertising; they are stored with our hosting provider (Supabase) and deleted together with your account. Nothing is recorded while you are not signed in. The app contains no third-party analytics SDK; Google AdMob collects its own data separately, as described above. We process these events on the basis of our legitimate interest in improving the service; you can object at any time by writing to us.</p>
+      <p>To understand which features are used and whether the service works, we record events in our own database. Some come from the app: for example, that you opened Today, used Best day or saw the Kiun+ offer. Others are recorded by the server: for example, that the Oracle answered, a document was written or a purchase was confirmed, with technical details such as the language, the type of document, the product, an error code and the cost of the AI call.</p>
+      <p>An event contains your account identifier and the time. It never contains names, birth details, questions or answers. Events are not shared with anyone and are not used for advertising. We keep them for 12 months. You can object to this at any time by writing to us.</p>
     </div>
 
-    <h2 class="label">Legal basis and retention</h2>
+    <h2 class="label" id="retention">How long we keep data</h2>
+    <div class="stack" style="gap:24px">
+      <table>
+        <thead>
+          <tr><th>Data</th><th>Kept</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="key half">Saved charts</td><td>Until you delete the chart or your account</td></tr>
+          <tr><td class="key half">Account, conversations, documents</td><td>Until you delete your account</td></tr>
+          <tr><td class="key half">Purchase records</td><td>Without a time limit; after you delete the account, without a link to it</td></tr>
+          <tr><td class="key half">Reports about AI answers</td><td>6 months</td></tr>
+          <tr><td class="key half">Usage events</td><td>12 months</td></tr>
+          <tr><td class="key half">Server log: IP address, time, the address requested and the type of app or browser</td><td>14 days</td></tr>
+          <tr><td class="key half">Backup copies</td><td>Up to 30 days</td></tr>
+        </tbody>
+      </table>
+      <p>What remains after you delete your account, and for how long, is listed on the <a href="/bazi/delete-account/#kept">account deletion page</a>.</p>
+    </div>
+
+    <h2 class="label">Legal basis</h2>
     <div class="stack">
-      <p>Under the GDPR we process your data to perform the service you asked for (calculating charts, producing readings, running purchases), to meet legal obligations such as keeping records of transactions, and — for optional rewarded ads — on the basis of your consent, given by choosing to watch one.</p>
-      <p>We keep your charts and conversations until you delete them or delete your account. Records of purchases are kept for as long as tax and accounting law in Poland requires, even after account deletion: at that point they are kept only as an anonymised purchase journal — the store transaction identifier, product identifier, number of crystals and date, with no link to you.</p>
+      <ul class="principles dense plain">
+        <li><strong>Performing our contract with you</strong> (Art. 6(1)(b) GDPR) — your account, charts, conversations, documents and purchases.</li>
+        <li><strong>Our legitimate interest</strong> (Art. 6(1)(f) GDPR) — keeping the service secure, preventing abuse of free questions and purchases, reviewing reported answers, and understanding which features are used.</li>
+        <li><strong>Legal obligation</strong> (Art. 6(1)(c) GDPR) — where the law requires us to keep or hand over certain records.</li>
+      </ul>
     </div>
 
     <h2 class="label" id="deletion">Deleting your data</h2>
     <div class="stack">
-      <p>You can delete individual charts and conversations inside the app at any time. To delete your account and everything attached to it, use Settings → Delete account in the app (see <a href="/bazi/delete-account/">how account deletion works</a>), or write to <a href="mailto:contact@astrallabs.eu">contact@astrallabs.eu</a> from the address you signed up with and we will erase it. Anonymous accounts have no email address, so we cannot verify an emailed request: delete an anonymous account in the app (Settings → Delete account).</p>
-      <p>The rules of the service are in the <a href="/bazi/terms/">terms of use</a>.</p>
-      <p>You also have the right to ask what we hold about you, to correct it, to receive a copy, to object to processing, and to complain to the Polish data protection authority (UODO).</p>
+      <p>You can delete a saved chart in the app at any time. Conversations about it and documents are not deleted with the chart: they are deleted together with your account. To delete your account and the data attached to it, open Profile → Delete account, or write to <a href="mailto:contact@astrallabs.eu">contact@astrallabs.eu</a> from the address you signed up with. If you use the app without an account, we have no address to check your request against, so delete the data in the app.</p>
+      <p>The <a href="/bazi/delete-account/">account deletion page</a> lists what is erased and what remains.</p>
     </div>
+
+    <h2 class="label">Your rights</h2>
+    <p>You have the right to access your data, to have it corrected or erased, to restrict its processing, to receive a copy of it, and to object to processing based on our legitimate interest. Write to <a href="mailto:contact@astrallabs.eu">contact@astrallabs.eu</a>. You also have the right to complain to the Polish data protection authority, the President of the Personal Data Protection Office (UODO), ul. Stawki 2, 00-193 Warszawa.</p>
 
     <h2 class="label">Children</h2>
     <p>Kiun is not intended for children under 16, and we do not knowingly collect their data. If you believe a child has created an account, write to us and we will remove it.</p>
 
     <h2 class="label">Changes</h2>
-    <p>If this policy changes, the date at the top will change with it, and material changes will be announced in the app before they take effect.</p>
+    <p>If this policy changes, the date at the top changes with it. The rules of the service are in the <a href="/bazi/terms/">terms of use</a>.</p>
 
     <h2 class="label">Who is responsible</h2>
     <p>The data controller is the business named below. For any privacy question, write to <a href="mailto:contact@astrallabs.eu">contact@astrallabs.eu</a>.</p>
